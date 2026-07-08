@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://eglisevivantekabuga.rw/en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eglisevivantekabuga.rw/en"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://eglisevivantekabuga.rw/fr"/>
+    <xhtml:link rel="alternate" hreflang="rw" href="https://eglisevivantekabuga.rw/rw"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://eglisevivantekabuga.rw/en/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eglisevivantekabuga.rw/en/about"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://eglisevivantekabuga.rw/fr/about"/>
+    <xhtml:link rel="alternate" hreflang="rw" href="https://eglisevivantekabuga.rw/rw/about"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://eglisevivantekabuga.rw/en/vision</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eglisevivantekabuga.rw/en/vision"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://eglisevivantekabuga.rw/fr/vision"/>
+    <xhtml:link rel="alternate" hreflang="rw" href="https://eglisevivantekabuga.rw/rw/vision"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://eglisevivantekabuga.rw/en/sermons</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eglisevivantekabuga.rw/en/sermons"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://eglisevivantekabuga.rw/fr/sermons"/>
+    <xhtml:link rel="alternate" hreflang="rw" href="https://eglisevivantekabuga.rw/rw/sermons"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://eglisevivantekabuga.rw/en/events</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eglisevivantekabuga.rw/en/events"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://eglisevivantekabuga.rw/fr/events"/>
+    <xhtml:link rel="alternate" hreflang="rw" href="https://eglisevivantekabuga.rw/rw/events"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://eglisevivantekabuga.rw/en/ministries</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eglisevivantekabuga.rw/en/ministries"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://eglisevivantekabuga.rw/fr/ministries"/>
+    <xhtml:link rel="alternate" hreflang="rw" href="https://eglisevivantekabuga.rw/rw/ministries"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://eglisevivantekabuga.rw/en/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eglisevivantekabuga.rw/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://eglisevivantekabuga.rw/fr/contact"/>
+    <xhtml:link rel="alternate" hreflang="rw" href="https://eglisevivantekabuga.rw/rw/contact"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://eglisevivantekabuga.rw/en/gallery</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eglisevivantekabuga.rw/en/gallery"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://eglisevivantekabuga.rw/fr/gallery"/>
+    <xhtml:link rel="alternate" hreflang="rw" href="https://eglisevivantekabuga.rw/rw/gallery"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://eglisevivantekabuga.rw/en/prayers</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eglisevivantekabuga.rw/en/prayers"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://eglisevivantekabuga.rw/fr/prayers"/>
+    <xhtml:link rel="alternate" hreflang="rw" href="https://eglisevivantekabuga.rw/rw/prayers"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://eglisevivantekabuga.rw/en/giving</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eglisevivantekabuga.rw/en/giving"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://eglisevivantekabuga.rw/fr/giving"/>
+    <xhtml:link rel="alternate" hreflang="rw" href="https://eglisevivantekabuga.rw/rw/giving"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+</urlset>

@@ -1,0 +1,50 @@
+{
+  "name": "Eglise Vivante Kabuga",
+  "short_name": "EV Kabuga",
+  "description": "A Christ-centered community in Kabuga, Rwanda devoted to expository discipleship, passionate worship, and active global outreach.",
+  "start_url": "/en",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "categories": ["religion", "education", "community"],
+  "lang": "en",
+  "dir": "ltr",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [],
+  "related_applications": [],
+  "shortcuts": [
+    {
+      "name": "Sermons",
+      "short_name": "Sermons",
+      "description": "Listen to recent sermons",
+      "url": "/en/sermons"
+    },
+    {
+      "name": "Give",
+      "short_name": "Give",
+      "description": "Make a donation",
+      "url": "/en/giving"
+    },
+    {
+      "name": "Events",
+      "short_name": "Events",
+      "description": "Upcoming church events",
+      "url": "/en/events"
+    }
+  ]
+}

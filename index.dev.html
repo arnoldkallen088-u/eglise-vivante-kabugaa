@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Eglise Vivante Kabuga" />
+    <meta name="theme-color" content="#0c0a09" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="description" content="Eglise Vivante Kabuga - A Christ-centered community devoted to expository discipleship, passionate worship, and active global outreach." />
+    <meta name="keywords" content="Eglise Vivante Kabuga, church, Rwanda, Kabuga, Christian, worship, sermons, ministry" />
+    <meta name="author" content="Eglise Vivante Kabuga" />
+    <meta name="robots" content="index, follow" />
+    <meta name="revisit-after" content="7 days" />
+
+    <!-- Preconnect to critical origins -->
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="dns-prefetch" href="https://images.unsplash.com" />
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:title" content="Eglise Vivante Kabuga | Christ-Centered Community" />
+    <meta property="og:description" content="A Christ-centered community devoted to expository discipleship, passionate worship, and active global outreach." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://eglisevivantekabuga.rw" />
+    <meta property="og:image" content="https://eglisevivantekabuga.rw/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:site_name" content="Eglise Vivante Kabuga" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Eglise Vivante Kabuga | Christ-Centered Community" />
+    <meta name="twitter:description" content="A Christ-centered community devoted to expository discipleship, passionate worship, and active global outreach." />
+    <meta name="twitter:image" content="https://eglisevivantekabuga.rw/og-image.jpg" />
+
+    <!-- Hreflang for multilingual SEO -->
+    <link rel="alternate" hreflang="en" href="https://eglisevivantekabuga.rw/en" />
+    <link rel="alternate" hreflang="fr" href="https://eglisevivantekabuga.rw/fr" />
+    <link rel="alternate" hreflang="rw" href="https://eglisevivantekabuga.rw/rw" />
+    <link rel="alternate" hreflang="x-default" href="https://eglisevivantekabuga.rw/en" />
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://eglisevivantekabuga.rw" />
+
+    <title>Eglise Vivante Kabuga | Christ-Centered Community in Rwanda</title>
+    <link rel="manifest" href="./manifest.json?v=2" />
+    <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+    <!-- JSON-LD Structured Data for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Church",
+      "name": "Eglise Vivante Kabuga",
+      "alternateName": "Église Vivante Kabuga",
+      "url": "https://eglisevivantekabuga.rw",
+      "description": "A Christ-centered community devoted to expository discipleship, passionate worship, and active global outreach.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Kabuga",
+        "addressRegion": "Kigali",
+        "addressCountry": "RW"
+      },
+      "telephone": "+250 788 623 907",
+      "email": "info@eglisevivantekabuga.org",
+      "sameAs": [
+        "https://facebook.com/eglisevivantekabuga",
+        "https://instagram.com/eglisevivantekabuga",
+        "https://www.youtube.com/channel/UC3Ub80YXTP1r7Tg2IasAiNw",
+        "https://x.com/ev_kabuga"
+      ]
+    }
+    </script>
+
+    <!-- PWA Service Worker Registration -->
+    <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js').catch(() => {});
+      });
+    }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/frontend/src/main.jsx"></script>
+  </body>
+</html>
+

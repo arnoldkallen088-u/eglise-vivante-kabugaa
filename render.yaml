@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: eglise-vivante-kabuga
+    env: node
+    plan: free
+    branch: main
+    buildCommand: npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: "3000"
+      - key: JWT_SECRET
+        value: 60c847527f450344a86e9313ee7ee85eab6c7b60385c6fc781d21b57c1286a38
+      - key: DB_HOST
+        sync: false
+      - key: DB_PORT
+        value: "3306"
+      - key: DB_USER
+        value: root
+      - key: DB_PASSWORD
+        sync: false
+      - key: DB_NAME
+        value: eglise_vivante_kabuga
+      - key: ALLOW_JSON_FALLBACK
+        value: "false"
+      - key: CORS_ORIGIN
+        value: https://eglisevivantekabuga.rw,https://www.eglisevivantekabuga.rw

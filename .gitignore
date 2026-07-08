@@ -1,0 +1,25 @@
+node_modules/
+build/
+coverage/
+.DS_Store
+*.log
+
+# Environment files (never commit secrets)
+.env
+.env.local
+.env.production
+.env.*.local
+
+# But allow example env files
+!.env.example
+
+# Build artifacts
+dist/
+
+# Uploaded media
+data/uploads/*
+!data/uploads/.gitkeep
+
+# Database files
+data/*.db
+data/*.sqlite
